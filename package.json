@@ -1,0 +1,14 @@
+{
+  "name": "codelens",
+  "version": "1.0.0",
+  "description": "CodeLens AI Code Review Assistant",
+  "scripts": {
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\" \"npm run start:analyzer\"",
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:analyzer": "cd analyzer && venv\\Scripts\\activate && uvicorn app.main:app --reload --port 8000"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
